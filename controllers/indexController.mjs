@@ -1,6 +1,5 @@
-import fs from 'node:fs/promises'
-import path from 'node:path'
-import { messages } from '../app.mjs'
+
+import { messages } from '../db.mjs'
 
 export async function getAll(req, res) {
     res.render('index', { messages })
