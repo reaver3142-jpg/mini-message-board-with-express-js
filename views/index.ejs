@@ -1,0 +1,20 @@
+<html>
+
+<head>
+    <title>messages</title>
+</head>
+
+<body>
+    <h1>messages</h1>
+    <ul>
+        <% messages.forEach(message=> { %>
+            <li>
+                <%= message.name %>
+                    <br>
+                    <%=message.text %>
+            </li>
+            <% }) %>
+    </ul>
+</body>
+
+</html>
