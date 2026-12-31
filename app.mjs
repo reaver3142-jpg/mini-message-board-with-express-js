@@ -4,6 +4,7 @@ import indexRouter from './routers/indexRouter.mjs'
 import newRouter from './routers/newRouter.mjs'
 
 const app = express()
+app.use(express.urlencoded({ extended: false }))
 
 app.set('view engine', 'ejs')
 app.set('views', path.join(import.meta.dirname, 'views'))
